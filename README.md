@@ -25,8 +25,8 @@ I design and ship end-to-end products: agent workflows, document intelligence an
 
 #### What I work with
 
-**TypeScript · JavaScript · React · Next.js · Electron · Supabase · Vercel**
-AI: OpenRouter, Gemini, Groq
+**TypeScript · JavaScript · React · Next.js · Electron · Supabase · Vercel**<br>
+AI: OpenRouter, Gemini, Groq<br>
 Tools: Claude Code, Git, VS Code
 
 Currently getting better at C++ and DSA, backend development and system design, and learning how to build AI agents and LLM systems that are actually reliable.
